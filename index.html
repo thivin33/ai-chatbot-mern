@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Document title -->
+    <title>ChatBot Ai</title>
+    <meta name="description" content="Chatbot application" />
+    <meta name="author" content="" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:title" content="Chatbot" />
+    <meta property="og:description" content="Chatbot application" />
+    <meta property="og:type" content="website" />
+    <!-- Removed external Lovable opengraph image -->
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="" />
+    <!-- Favicon: use placeholder.svg in public/ to avoid Lovable icon -->
+    <link rel="icon" href="/placeholder.svg" />
+    <!-- Inline theme init to avoid flash: checks localStorage then system preference -->
+    <script>
+      (function() {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+          else if (theme === 'light') document.documentElement.classList.remove('dark');
+          else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
